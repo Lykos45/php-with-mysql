@@ -12,3 +12,4 @@ function getAllUsers(PDO $pdo): array {
     $stmt->execute();
     return $stmt->fetchAll();
 }
+

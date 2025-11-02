@@ -19,3 +19,4 @@ try {
 } catch (PDOException $e) {
     exit('Database connection failed: ' . htmlspecialchars($e->getMessage()));
 }
+

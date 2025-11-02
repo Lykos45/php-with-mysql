@@ -48,3 +48,4 @@ $rows = getAllUsers($pdo);
 </section>
 
 <?php include __DIR__ . '/footer.php'; ?>
+
